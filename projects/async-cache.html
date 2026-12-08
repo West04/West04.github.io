@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Case Study &mdash; Your Name</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="../index.html">Your Name</a>
+        <div class="links">
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#skills">Skills</a>
+          <a href="https://github.com/your-username">GitHub</a>
+          <a href="mailto:you@example.com">Email</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p><a href="../index.html">&larr; Back to portfolio</a></p>
+
+    <section>
+      <h1>[Project Title]</h1>
+      <p class="meta">[Language / Runtime] &bull; [Key Techniques] &bull; [Verification Tools]</p>
+      <p class="lead">
+        [1&ndash;2 sentence summary of what the system does and the core engineering challenge it addresses.]
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/your-username/your-project-repo">View Source on GitHub</a>
+      </div>
+    </section>
+
+    <section id="problem">
+      <h2>1. Problem &amp; System Boundary</h2>
+      <p>
+        [Explain what the system does, why it is non-trivial, and what constraints matter (concurrency, memory limits, failure handling, wire protocol, etc.).]
+      </p>
+      <div class="card">
+        <h3>What I Built vs. Provided Scaffold</h3>
+        <ul>
+          <li><strong>Implemented by me:</strong> [e.g., core synchronization, state machine, allocator, or protocol logic in <code>file.c</code>]</li>
+          <li><strong>Provided scaffold:</strong> [e.g., trace driver, Makefile, or test harness provided in coursework]</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <h2>2. Architecture &amp; Tradeoffs</h2>
+      <p>
+        [Walk through how the main components interact and explain 2&ndash;3 key design decisions, invariants, or tradeoffs you made and why.]
+      </p>
+      <ul>
+        <li><strong>[Decision / Invariant 1]:</strong> [What constraint forced this choice and what alternative you avoided.]</li>
+        <li><strong>[Decision / Invariant 2]:</strong> [How state transitions, locking, or resource bounds are maintained.]</li>
+      </ul>
+    </section>
+
+    <section id="verification">
+      <h2>3. Verification &amp; Debugging</h2>
+      <p>
+        [Describe how you tested correctness—stress workloads, Valgrind/Helgrind, fault injection, unit tests—and specific failure modes you checked.]
+      </p>
+      <div class="card">
+        <h3>Bug / Edge Case Diagnosed</h3>
+        <p>
+          [Describe at least one real bug, race condition, or edge case you hit, how you reproduced/diagnosed it, and the fix that resolved it.]
+        </p>
+      </div>
+    </section>
+
+    <section id="evidence">
+      <h2>4. Concrete Evidence &amp; Next Improvements</h2>
+      <p>
+        [Include a state/architecture diagram, sample terminal output, event trace, or benchmark/test results from a real run.]
+      </p>
+      <pre><code># Paste real build/test or Valgrind/Helgrind output here
+$ make test
+...</code></pre>
+      <h3>What I Would Improve Next</h3>
+      <p>
+        [Note honest current limitations and one or two concrete architectural improvements you would tackle next.]
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      &copy; 2026 Your Name &bull; <a href="../index.html">Portfolio Home</a> &bull; <a href="https://github.com/your-username">GitHub</a> &bull; <a href="mailto:you@example.com">you@example.com</a>
+    </div>
+  </footer>
+</body>
+</html>
