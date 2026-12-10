@@ -3,94 +3,204 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Project Case Study &mdash; Your Name</title>
+  <title>[Project Title] &mdash; Case Study &mdash; West McCabe</title>
+  <meta name="description" content="Engineering case study: [Project Title]. Problem, architecture and tradeoffs, verification, and evidence.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' fill='%23fff' text-anchor='middle'%3EWM%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
     <div class="wrap">
-      <nav>
-        <a class="brand" href="../index.html">Your Name</a>
+      <nav aria-label="Primary">
+        <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">WM</span>West McCabe</a>
         <div class="links">
           <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#experience">Experience</a>
           <a href="../index.html#skills">Skills</a>
-          <a href="https://github.com/your-username">GitHub</a>
-          <a href="mailto:you@example.com">Email</a>
+          <a href="../index.html#contact">Contact</a>
+          <a href="https://github.com/West04">GitHub</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <p><a href="../index.html">&larr; Back to portfolio</a></p>
+  <main id="main" class="wrap">
+    <p class="breadcrumb"><a href="../index.html">&larr; Back to portfolio</a></p>
 
-    <section>
-      <h1>[Project Title]</h1>
-      <p class="meta">[Language / Runtime] &bull; [Key Techniques] &bull; [Verification Tools]</p>
+    <section class="hero" aria-labelledby="title">
+      <p class="kicker">Engineering Case Study</p>
+      <h1 id="title">[Project Title]</h1>
+      <ul class="tags" aria-label="Technologies">
+        <li>[Language / Runtime]</li>
+        <li>[Key Technique]</li>
+        <li>[Key Technique]</li>
+        <li>[Verification Tool]</li>
+      </ul>
       <p class="lead">
         [1&ndash;2 sentence summary of what the system does and the core engineering challenge it addresses.]
       </p>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/your-username/your-project-repo">View Source on GitHub</a>
+        <a class="btn primary" href="https://github.com/West04/your-project-repo">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          View Source on GitHub
+        </a>
       </div>
+
+      <dl class="facts">
+        <div><dt>My role</dt><dd>[e.g., Sole implementer of cache.c]</dd></div>
+        <div><dt>Context</dt><dd>[Course name, Term]</dd></div>
+        <div><dt>Language</dt><dd>[e.g., C11, POSIX threads]</dd></div>
+        <div><dt>Verified with</dt><dd>[e.g., Valgrind, Helgrind, stress traces]</dd></div>
+      </dl>
+
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#problem">Problem &amp; system boundary</a></li>
+          <li><a href="#architecture">Architecture &amp; tradeoffs</a></li>
+          <li><a href="#verification">Verification &amp; debugging</a></li>
+          <li><a href="#evidence">Evidence &amp; next steps</a></li>
+        </ol>
+      </nav>
     </section>
 
-    <section id="problem">
-      <h2>1. Problem &amp; System Boundary</h2>
-      <p>
-        [Explain what the system does, why it is non-trivial, and what constraints matter (concurrency, memory limits, failure handling, wire protocol, etc.).]
-      </p>
-      <div class="card">
-        <h3>What I Built vs. Provided Scaffold</h3>
-        <ul>
-          <li><strong>Implemented by me:</strong> [e.g., core synchronization, state machine, allocator, or protocol logic in <code>file.c</code>]</li>
-          <li><strong>Provided scaffold:</strong> [e.g., trace driver, Makefile, or test harness provided in coursework]</li>
-        </ul>
+    <section id="problem" class="section" aria-labelledby="problem-title">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 id="problem-title">Problem &amp; System Boundary</h2>
       </div>
-    </section>
-
-    <section id="architecture">
-      <h2>2. Architecture &amp; Tradeoffs</h2>
-      <p>
-        [Walk through how the main components interact and explain 2&ndash;3 key design decisions, invariants, or tradeoffs you made and why.]
-      </p>
-      <ul>
-        <li><strong>[Decision / Invariant 1]:</strong> [What constraint forced this choice and what alternative you avoided.]</li>
-        <li><strong>[Decision / Invariant 2]:</strong> [How state transitions, locking, or resource bounds are maintained.]</li>
-      </ul>
-    </section>
-
-    <section id="verification">
-      <h2>3. Verification &amp; Debugging</h2>
-      <p>
-        [Describe how you tested correctness—stress workloads, Valgrind/Helgrind, fault injection, unit tests—and specific failure modes you checked.]
-      </p>
-      <div class="card">
-        <h3>Bug / Edge Case Diagnosed</h3>
+      <div class="prose">
         <p>
-          [Describe at least one real bug, race condition, or edge case you hit, how you reproduced/diagnosed it, and the fix that resolved it.]
+          [Explain what the system does, why it is non-trivial, and what constraints matter (concurrency, memory limits, failure handling, wire protocol, etc.).]
         </p>
       </div>
+      <div class="split">
+        <div class="card built">
+          <p class="card-label">Implemented by me</p>
+          <p>[e.g., core synchronization, state machine, allocator, or protocol logic in <code>file.c</code>]</p>
+        </div>
+        <div class="card provided">
+          <p class="card-label">Provided scaffold</p>
+          <p>[e.g., trace driver, Makefile, or test harness provided in coursework]</p>
+        </div>
+      </div>
     </section>
 
-    <section id="evidence">
-      <h2>4. Concrete Evidence &amp; Next Improvements</h2>
-      <p>
-        [Include a state/architecture diagram, sample terminal output, event trace, or benchmark/test results from a real run.]
-      </p>
-      <pre><code># Paste real build/test or Valgrind/Helgrind output here
-$ make test
+    <section id="architecture" class="section" aria-labelledby="architecture-title">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 id="architecture-title">Architecture &amp; Tradeoffs</h2>
+      </div>
+      <div class="prose">
+        <p>
+          [Walk through how the main components interact and explain 2&ndash;3 key design decisions, invariants, or tradeoffs you made and why.]
+        </p>
+      </div>
+
+      <figure>
+        <pre aria-label="Architecture diagram"><code>[Replace with a text diagram of the components or state machine, e.g.:
+
+  get(key) ──► lookup ──► HIT ──► return
+                  │
+                  └──► MISS ──► [in-flight?] ──► wait
+                                     │
+                                     └──► fetch (lock released) ──► insert ──► broadcast]</code></pre>
+        <figcaption>[Caption describing the diagram]</figcaption>
+      </figure>
+
+      <ol class="decisions">
+        <li>
+          <strong>[Decision / Invariant 1]</strong>
+          <p>[What constraint forced this choice and what alternative you avoided.]</p>
+        </li>
+        <li>
+          <strong>[Decision / Invariant 2]</strong>
+          <p>[How state transitions, locking, or resource bounds are maintained.]</p>
+        </li>
+        <li>
+          <strong>[Decision / Invariant 3 &mdash; optional]</strong>
+          <p>[Another tradeoff worth explaining, or delete this item.]</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="verification" class="section" aria-labelledby="verification-title">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 id="verification-title">Verification &amp; Debugging</h2>
+      </div>
+      <div class="prose">
+        <p>
+          [Describe how you tested correctness&mdash;stress workloads, Valgrind/Helgrind, fault injection, unit tests&mdash;and specific failure modes you checked.]
+        </p>
+      </div>
+
+      <div class="card bug">
+        <p class="card-label">Bug diagnosed &amp; fixed</p>
+        <h3>[Short name of the bug, race, or edge case]</h3>
+        <dl>
+          <div>
+            <dt>Symptom</dt>
+            <dd>[What you observed and under which workload or flags it appeared.]</dd>
+          </div>
+          <div>
+            <dt>Root cause</dt>
+            <dd>[How you reproduced and diagnosed it, and what was actually going wrong.]</dd>
+          </div>
+          <div>
+            <dt>Fix</dt>
+            <dd>[The change that resolved it and how you confirmed the fix.]</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="evidence" class="section" aria-labelledby="evidence-title">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2 id="evidence-title">Concrete Evidence &amp; Next Improvements</h2>
+      </div>
+      <div class="prose">
+        <p>
+          [Include a state/architecture diagram, sample terminal output, event trace, or benchmark/test results from a real run.]
+        </p>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-bar" aria-hidden="true">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="title">[terminal &mdash; make test]</span>
+        </div>
+<pre><code><span class="c"># Paste real build/test or Valgrind/Helgrind output here</span>
+<span class="p">$</span> make test
 ...</code></pre>
+      </div>
+
       <h3>What I Would Improve Next</h3>
-      <p>
-        [Note honest current limitations and one or two concrete architectural improvements you would tackle next.]
-      </p>
+      <div class="prose">
+        <p>
+          [Note honest current limitations and one or two concrete architectural improvements you would tackle next.]
+        </p>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/West04/your-project-repo">View Source on GitHub</a>
+        <a class="btn" href="../index.html#projects">&larr; All Projects</a>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="wrap">
-      &copy; 2026 Your Name &bull; <a href="../index.html">Portfolio Home</a> &bull; <a href="https://github.com/your-username">GitHub</a> &bull; <a href="mailto:you@example.com">you@example.com</a>
+      <span>&copy; 2026 West McCabe</span>
+      <nav aria-label="Footer">
+        <a href="../index.html">Portfolio Home</a>
+        <a href="https://github.com/West04">GitHub</a>
+        <a href="mailto:west@finleysound.com">west@finleysound.com</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -3,68 +3,196 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name &mdash; Systems &amp; Software Engineer</title>
+  <title>West McCabe &mdash; Software Engineer</title>
+  <meta name="description" content="West McCabe — Computer Science student at Sacramento State (Mathematics minor, December 2026) with two years of full-stack and AI/ML work at CoopDIGITy. Seeking full-time software engineering, ML/AI engineering, and applied data science roles.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' fill='%23fff' text-anchor='middle'%3EWM%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
     <div class="wrap">
-      <nav>
-        <a class="brand" href="index.html">Your Name</a>
+      <nav aria-label="Primary">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">WM</span>West McCabe</a>
         <div class="links">
           <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
-          <a href="https://github.com/your-username">GitHub</a>
-          <a href="mailto:you@example.com">Email</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/West04">GitHub</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section>
-      <h1>Your Name</h1>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <p class="kicker">Computer Science &middot; Sacramento State</p>
+      <h1 id="intro">West McCabe</h1>
       <p class="lead">
-        Computer Science student at [University] focusing on systems programming, concurrency, and network protocols. I like building software where correctness, performance, and failure modes actually matter.
+        Computer Science student at Sacramento State, graduating in December 2026 with a minor in Mathematics. For the past two years I have worked at CoopDIGITy, building frontend, backend, and AI/ML features for sales dashboards used by pet food manufacturers and distributors.
       </p>
+      <ul class="hero-facts">
+        <li>B.S. Computer Science, Mathematics minor &middot; December 2026</li>
+        <li>2 years of industry experience at CoopDIGITy</li>
+        <li>Seeking full-time software, ML/AI, and data science roles</li>
+      </ul>
       <div class="actions">
-        <a class="btn primary" href="#projects">Read Case Studies</a>
-        <a class="btn" href="https://github.com/your-username">GitHub Profile</a>
-        <a class="btn" href="mailto:you@example.com">Contact</a>
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="https://github.com/West04">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub Profile
+        </a>
+        <a class="btn" href="mailto:west@finleysound.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          Email Me
+        </a>
+        <!-- Add LinkedIn / Résumé buttons here later, e.g.:
+        <a class="btn" href="https://www.linkedin.com/in/...">LinkedIn</a>
+        <a class="btn" href="resume.pdf">Résumé</a> -->
       </div>
     </section>
 
-    <section id="projects">
-      <h2>Featured Engineering Projects</h2>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 id="projects-title">Featured Engineering Project</h2>
+      </div>
 
-      <article class="card">
-        <h3><a href="projects/async-cache.html">Concurrent Fetch-On-Miss Cache (C11 / pthreads)</a></h3>
-        <p class="meta">C11 &bull; POSIX Threads &bull; Custom Free-List Allocator &bull; Valgrind / Helgrind</p>
-        <p>
-          Thread-safe variable-size cache supporting non-blocking fast hits, stampede coalescing for concurrent misses on the same key, bounded backing-store fetch throttling, and deadlock-free shutdown.
+      <article class="card project">
+        <p class="project-label">Case Study &middot; [Area, e.g., Operating Systems]</p>
+        <h3><a href="projects/async-cache.html">[Featured Project Title]</a></h3>
+        <ul class="tags" aria-label="Technologies">
+          <li>[Language]</li>
+          <li>[Key Technique]</li>
+          <li>[Key Technique]</li>
+          <li>[Verification Tool]</li>
+        </ul>
+        <p class="muted">
+          [2&ndash;3 sentence summary: what the system does, the hard engineering problem it solves, and what you built.]
         </p>
-        <p>
-          <a href="projects/async-cache.html">Read the technical case study &rarr;</a> &nbsp;|&nbsp;
-          <a href="https://github.com/your-username/async-cache">View source on GitHub &rarr;</a>
-        </p>
+        <ul class="highlights">
+          <li><strong>[Highlight 1]</strong>[One-line explanation]</li>
+          <li><strong>[Highlight 2]</strong>[One-line explanation]</li>
+          <li><strong>[Highlight 3]</strong>[One-line explanation]</li>
+          <li><strong>[Highlight 4]</strong>[One-line explanation]</li>
+        </ul>
+        <div class="card-links">
+          <a href="projects/async-cache.html">Read the technical case study &rarr;</a>
+          <a href="https://github.com/West04/your-project-repo">View source on GitHub &rarr;</a>
+        </div>
       </article>
 
-      <!-- Add more project cards here if you have additional strong work -->
+      <h3 class="subhead">Other Projects</h3>
+      <div class="grid">
+        <article class="card mini">
+          <h4>Personal Budget App</h4>
+          <ul class="tags neutral" aria-label="Technologies"><li>[Tech]</li><li>[Tech]</li></ul>
+          <p>[One or two sentences: what it does and the most interesting technical piece.]</p>
+          <!-- <a href="https://github.com/West04/REPO">Source &rarr;</a> -->
+        </article>
+        <article class="card mini">
+          <h4>AI Podcast Generator</h4>
+          <ul class="tags neutral" aria-label="Technologies"><li>[Tech]</li><li>[Tech]</li></ul>
+          <p>[One or two sentences: what it does and the most interesting technical piece.]</p>
+          <!-- <a href="https://github.com/West04/REPO">Source &rarr;</a> -->
+        </article>
+        <article class="card mini">
+          <h4>Learning Platform</h4>
+          <ul class="tags neutral" aria-label="Technologies"><li>[Tech]</li><li>[Tech]</li></ul>
+          <p>[One or two sentences: what it does and the most interesting technical piece.]</p>
+          <!-- <a href="https://github.com/West04/REPO">Source &rarr;</a> -->
+        </article>
+      </div>
     </section>
 
-    <section id="skills">
-      <h2>Technical Background</h2>
-      <ul>
-        <li><strong>Languages:</strong> C (C11), Java, Python, SQL, x86/assembly basics</li>
-        <li><strong>Systems &amp; Networking:</strong> POSIX processes &amp; threads, TCP/UDP sockets, HTTP/1.1, custom reliability &amp; congestion control</li>
-        <li><strong>Tooling:</strong> Linux, Git, Make, GDB, Valgrind, Helgrind, Wireshark</li>
-      </ul>
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 id="experience-title">Experience</h2>
+      </div>
+
+      <article class="card role">
+        <div class="role-head">
+          <div>
+            <h3>[Job Title]</h3>
+            <p class="role-org">CoopDIGITy</p>
+          </div>
+          <p class="role-dates">[Month Year] &ndash; Present &middot; 2 years</p>
+        </div>
+        <p class="muted">
+          CoopDIGITy is a local tech company that builds sales dashboards for pet food manufacturers and distributors. I work across the frontend and backend, and on the company&rsquo;s AI/ML projects.
+        </p>
+        <ul>
+          <li><strong>Frontend:</strong> [What you built or improved on the dashboard UI, and the framework you used.]</li>
+          <li><strong>Backend:</strong> [Services, APIs, or data pipelines you worked on.]</li>
+          <li><strong>AI/ML:</strong> [An AI/ML project you contributed to and what it does for users.]</li>
+        </ul>
+        <ul class="tags neutral" aria-label="Technologies">
+          <li>[Tech stack]</li>
+          <li>[Tech stack]</li>
+          <li>[Tech stack]</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 id="skills-title">Skills</h2>
+      </div>
+      <div class="grid">
+        <div class="card skill">
+          <h3>Software Engineering</h3>
+          <ul class="tags neutral">
+            <li>Backend development</li>
+            <li>Frontend development</li>
+            <li>Software design</li>
+          </ul>
+        </div>
+        <div class="card skill">
+          <h3>AI &amp; Machine Learning</h3>
+          <ul class="tags neutral">
+            <li>Machine learning</li>
+            <li>LLM applications</li>
+            <li>Claude</li>
+          </ul>
+        </div>
+        <div class="card skill">
+          <h3>Languages &amp; Tools</h3>
+          <ul class="tags neutral">
+            <li>Python</li>
+            <li>[Language]</li>
+            <li>[Framework]</li>
+            <li>[Tool]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="contact">
+        <div>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>Open to full-time roles in software engineering, ML/AI engineering, and applied data science, starting after my December 2026 graduation. Email is the fastest way to reach me.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:west@finleysound.com">west@finleysound.com</a>
+          <a class="btn" href="https://github.com/West04">GitHub</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="wrap">
-      &copy; 2026 Your Name &bull; <a href="https://github.com/your-username">GitHub</a> &bull; <a href="mailto:you@example.com">you@example.com</a>
+      <span>&copy; 2026 West McCabe</span>
+      <nav aria-label="Footer">
+        <a href="https://github.com/West04">GitHub</a>
+        <a href="mailto:west@finleysound.com">west@finleysound.com</a>
+      </nav>
     </div>
   </footer>
 </body>
